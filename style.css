@@ -128,18 +128,41 @@ body {
 
 /* FRASE INFERIOR DE LA PORTADA */
 
+
 .texto-inferior {
     position: absolute;
-    bottom: 55px;
-    left: 5%;
-    width: 90%;
+    bottom: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(78%, 460px);
+    padding: 12px 18px;
     text-align: center;
-    font-size: 17px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(15px, 3.5vw, 19px);
     font-style: italic;
+    line-height: 1.4;
+
     color: #fff0d5;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
-    z-index: 5;
+    background: rgba(53, 16, 30, 0.88);
+    border: 1px solid rgba(214, 180, 106, 0.75);
+    border-radius: 30px;
+
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+
+    z-index: 10;
 }
+
+@media (max-width: 600px) {
+    .texto-inferior {
+        bottom: 75px;
+        width: 82%;
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+}
+
 
 /* ==========================
    EXPERIENCIA PRINCIPAL
