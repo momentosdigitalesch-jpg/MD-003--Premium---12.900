@@ -29,10 +29,9 @@ body {
     display: none !important;
 }
 
-
-/* ==========================
-   PORTADA - DISEÑO AJUSTADO
-========================== */
+/* =================================
+   PORTADA PRINCIPAL
+================================= */
 
 #inicio {
     position: relative;
@@ -40,9 +39,8 @@ body {
     min-height: 100vh;
     min-height: 100svh;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     overflow: hidden;
     padding: 0;
 
@@ -63,29 +61,30 @@ body {
     filter: none;
 }
 
-/* BLOQUE COMPLETO DE TEXTOS */
+/* TEXTOS PRINCIPALES */
 
 .texto-portada {
     position: absolute;
-    top: 24%;
-    left: 8%;
-    width: 84%;
+    top: 15%;
+    left: 7%;
+    width: 86%;
     text-align: center;
     color: #fff0d5;
 }
 
 .texto-portada .etiqueta {
-    color: #f5d58e;
+    font-family: 'Playfair Display', serif;
     font-size: 12px;
     letter-spacing: 3px;
-    margin-bottom: 18px;
+    color: #f5d58e;
+    margin-bottom: 15px;
 }
 
 .texto-portada h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(27px, 6vw, 42px);
     line-height: 1.2;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
     color: #f8dfaa;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
@@ -93,7 +92,7 @@ body {
 .subtitulo {
     font-size: 21px;
     font-style: italic;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
     color: #fff0d5;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
@@ -109,7 +108,7 @@ body {
 
 #btnAbrir {
     position: absolute;
-    top: 57%;
+    top: 48%;
     left: 15%;
     width: 70%;
     min-height: 52px;
@@ -137,98 +136,37 @@ body {
 
 /* FRASE INFERIOR: SOLO TEXTO */
 
-.texto-inferior {
+#inicio > .texto-inferior {
     position: absolute;
-    bottom: 85px;
-    left: 5%;
-    width: 78%;
+    top: 65%;
+    bottom: auto;
+    left: 7%;
+    width: 76%;
 
     padding: 0;
     margin: 0;
-
-    text-align: center;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 17px;
-    font-style: italic;
-    line-height: 1.4;
-
-    color: #fff0d5;
 
     background: transparent;
     border: none;
     border-radius: 0;
     box-shadow: none;
 
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.5;
+
+    text-align: center;
+    color: #fff0d5;
+
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
 
     z-index: 5;
 }
 
-/* ==========================
-   AJUSTES PARA CELULAR
-========================== */
-
-@media (max-width: 600px) {
-
-    #inicio {
-        min-height: 100vh;
-        min-height: 100svh;
-        background-position: center center;
-    }
-
-    .texto-portada {
-        top: 23%;
-        left: 7%;
-        width: 86%;
-    }
-
-    .texto-portada .etiqueta {
-        font-size: 11px;
-        letter-spacing: 2px;
-        margin-bottom: 15px;
-    }
-
-    .texto-portada h1 {
-        font-size: 30px;
-        margin-bottom: 13px;
-    }
-
-    .subtitulo {
-        font-size: 18px;
-        margin-bottom: 13px;
-    }
-
-    .frase-portada {
-        font-size: 16px;
-    }
-
-    #btnAbrir {
-        top: 56%;
-        left: 12%;
-        width: 76%;
-        min-height: 50px;
-        font-size: 15px;
-    }
-
-    .texto-inferior {
-        bottom: 85px;
-        left: 5%;
-        width: 78%;
-        font-size: 15px;
-    }
-
-    .control-musica {
-        right: 14px;
-        bottom: 14px;
-        z-index: 20;
-    }
-}
-
-
-
-/* ==========================
+/* =================================
    EXPERIENCIA PRINCIPAL
-========================== */
+================================= */
 
 #experiencia {
     width: 100%;
@@ -236,6 +174,8 @@ body {
     margin: 0 auto;
     padding: 25px 20px;
 }
+
+/* ENCABEZADO */
 
 .encabezado {
     text-align: center;
@@ -277,9 +217,9 @@ body {
     margin: 25px auto 0;
 }
 
-/* ==========================
+/* =================================
    GALERÍA
-========================== */
+================================= */
 
 .galeria {
     width: 100%;
@@ -329,9 +269,9 @@ body {
     transform: scale(1.025);
 }
 
-/* ==========================
+/* =================================
    DEDICATORIA
-========================== */
+================================= */
 
 .dedicatoria {
     position: relative;
@@ -363,9 +303,9 @@ body {
     line-height: 1.6;
 }
 
-/* ==========================
+/* =================================
    MENSAJE SORPRESA
-========================== */
+================================= */
 
 .sorpresa {
     text-align: center;
@@ -418,9 +358,9 @@ body {
     font-size: 32px;
 }
 
-/* ==========================
+/* =================================
    PIE DE PÁGINA
-========================== */
+================================= */
 
 .pie {
     text-align: center;
@@ -461,23 +401,28 @@ body {
     color: var(--champagne);
 }
 
-/* ==========================
+/* =================================
    CONTROL MUSICAL
-========================== */
+================================= */
 
 .control-musica {
     position: fixed;
     right: 18px;
     bottom: 18px;
     z-index: 9999;
+
     width: 48px;
     height: 48px;
+
     border: 1px solid var(--dorado);
     border-radius: 50%;
+
     background: rgba(84, 22, 41, 0.95);
     color: #f5dfaa;
+
     font-size: 24px;
     cursor: pointer;
+
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
     transition: 0.3s;
 }
@@ -486,9 +431,9 @@ body {
     transform: scale(1.08);
 }
 
-/* ==========================
+/* =================================
    ANIMACIONES
-========================== */
+================================= */
 
 @keyframes aparecer {
     from {
@@ -502,9 +447,9 @@ body {
     }
 }
 
-/* ==========================
+/* =================================
    TABLETS
-========================== */
+================================= */
 
 @media (max-width: 768px) {
 
@@ -525,9 +470,9 @@ body {
     }
 }
 
-/* ==========================
+/* =================================
    CELULARES
-========================== */
+================================= */
 
 @media (max-width: 600px) {
 
@@ -538,33 +483,45 @@ body {
     }
 
     .texto-portada {
-        top: 34%;
-        left: 8%;
-        width: 84%;
+        top: 15%;
+        left: 7%;
+        width: 86%;
+    }
+
+    .texto-portada .etiqueta {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 13px;
     }
 
     .texto-portada h1 {
-        font-size: 29px;
+        font-size: 30px;
+        margin-bottom: 13px;
     }
 
     .subtitulo {
-        font-size: 17px;
+        font-size: 18px;
+        margin-bottom: 13px;
     }
 
     .frase-portada {
+        font-size: 16px;
+    }
+
+    #inicio .portada #btnAbrir {
+        top: 48%;
+        left: 12%;
+        width: 76%;
+        min-height: 50px;
         font-size: 15px;
     }
 
-    #btnAbrir {
-        top: 67%;
-        left: 15%;
-        width: 70%;
-        font-size: 14px;
-    }
-
-    .texto-inferior {
-        bottom: 35px;
-        font-size: 15px;
+    #inicio > .texto-inferior {
+        top: 65%;
+        bottom: auto;
+        left: 7%;
+        width: 76%;
+        font-size: 16px;
     }
 
     #experiencia {
@@ -610,28 +567,5 @@ body {
     .control-musica {
         right: 14px;
         bottom: 14px;
-    }
-
-    @media (max-width: 600px) {
-
-    #btnAbrir {
-        top: 63%;
-        left: 15%;
-        width: 70%;
-    }
-
-    .texto-inferior {
-        bottom: 105px;
-        left: 5%;
-        width: 75%;
-        font-size: 16px;
-        padding: 9px;
-    }
-
-    .control-musica {
-        right: 14px;
-        bottom: 14px;
-        z-index: 20;
-    }
     }
 }
