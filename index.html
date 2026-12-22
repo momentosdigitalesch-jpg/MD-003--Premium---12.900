@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#541629">
+
+    <title>Una sorpresa especial | Momentos Digitales</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MÚSICA -->
+    <audio id="musica" loop preload="auto">
+        <source src="audio/melodia.mp3" type="audio/mpeg">
+    </audio>
+
+    <button
+        id="controlMusica"
+        class="control-musica"
+        aria-label="Activar música"
+        title="Activar música">
+        ♫
+    </button>
+
+    <!-- PORTADA -->
+    <section id="inicio">
+
+        <div class="portada">
+
+            <div class="texto-portada">
+
+                <p class="etiqueta">UN MOMENTO ESPECIAL PARA TI</p>
+
+                <h1>Una sorpresa especial</h1>
+
+                <p class="subtitulo">
+                    Hay detalles que llegan al corazón...
+                </p>
+
+                <p class="frase-portada">
+                    Porque los momentos más bonitos
+                    merecen ser inolvidables.
+                </p>
+
+            </div>
+
+            <button id="btnAbrir">
+                Abrir mi sorpresa ✨
+            </button>
+
+        </div>
+
+        <p class="texto-inferior">
+            Toca el sobre para descubrir tu sorpresa ♡
+        </p>
+
+    </section>
+
+    <!-- EXPERIENCIA PRINCIPAL -->
+    <main id="experiencia" class="oculto">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado">
+
+            <span class="adorno">✦</span>
+
+            <p class="etiqueta">MOMENTOS DIGITALES</p>
+
+            <h1>Un momento para recordar</h1>
+
+            <p>
+                Los detalles más lindos se guardan en el corazón.
+            </p>
+
+            <span class="linea-dorada"></span>
+
+        </header>
+
+        <!-- GALERÍA -->
+        <section class="galeria">
+
+            <h2>Nuestros recuerdos</h2>
+
+            <p class="descripcion">
+                Cada fotografía cuenta una historia especial.
+            </p>
+
+            <div class="fotos">
+
+                <div class="foto">
+                    <img
+                        src="img/foto1.png"
+                        alt="Nuestro primer recuerdo">
+                </div>
+
+                <div class="foto">
+                    <img
+                        src="img/foto2.png"
+                        alt="Un recuerdo inolvidable">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DEDICATORIA -->
+        <section class="dedicatoria">
+
+            <img
+                src="img/decoracion.png"
+                alt="Decoración floral"
+                class="decoracion">
+
+            <p class="etiqueta">UN MENSAJE PARA TI</p>
+
+            <h2>Con mucho cariño ♡</h2>
+
+            <p>
+                Hay personas y momentos que hacen nuestra vida
+                mucho más bonita. Esta pequeña sorpresa fue
+                preparada con cariño para ti.
+            </p>
+
+        </section>
+
+        <!-- MENSAJE SORPRESA -->
+        <section class="sorpresa">
+
+            <button id="btnSorpresa">
+                Descubrir mensaje especial ✨
+            </button>
+
+            <div
+                id="mensajeSorpresa"
+                class="mensaje-sorpresa oculto">
+
+                <span class="estrella">✧</span>
+
+                <h2>¡Eres alguien especial!</h2>
+
+                <p>
+                    Nunca olvides lo importante que eres.
+                    Que la vida te regale muchos motivos
+                    para sonreír, soñar y ser feliz.
+                </p>
+
+                <span class="corazon">♡</span>
+
+            </div>
+
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="pie">
+
+            <p>Hecho con cariño ♡</p>
+
+            <h3>Momentos Digitales</h3>
+
+            <p class="marca">
+                Cada detalle cuenta una historia.
+            </p>
+
+            <button id="btnVolver">
+                Volver a la portada
+            </button>
+
+        </footer>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

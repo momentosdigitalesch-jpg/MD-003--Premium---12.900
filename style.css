@@ -1,0 +1,509 @@
+
+:root {
+    --burdeos: #541629;
+    --burdeos-oscuro: #35101e;
+    --dorado: #d6b46a;
+    --champagne: #f5e8ce;
+    --crema: #fffaf3;
+    --texto: #51333a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--crema);
+    color: var(--texto);
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* ==========================
+   PORTADA PRINCIPAL
+========================== */
+
+#inicio {
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    background: radial-gradient(circle, #fffaf3, #ead8c8);
+}
+
+.portada {
+    position: relative;
+    width: min(100%, 650px);
+    height: min(82svh, 820px);
+    min-height: 480px;
+    background-image: url("img/portada.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0 10px 22px rgba(53, 16, 30, 0.22));
+}
+
+.texto-portada {
+    position: absolute;
+    top: 34%;
+    left: 13%;
+    width: 74%;
+    text-align: center;
+    color: var(--champagne);
+}
+
+.texto-portada .etiqueta {
+    color: #e9c77e;
+}
+
+.texto-portada h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 5vw, 39px);
+    line-height: 1.2;
+    margin-bottom: 14px;
+    color: #f8dfaa;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitulo {
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 14px;
+    color: #fff0d5;
+}
+
+.frase-portada {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #fff0d5;
+}
+
+#btnAbrir {
+    position: absolute;
+    top: 68%;
+    left: 20%;
+    width: 60%;
+    min-height: 48px;
+    background: linear-gradient(135deg, #7c263c, #481222);
+    color: #fff0d5;
+    border: 1px solid #e7c477;
+    border-radius: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+#btnAbrir:hover {
+    transform: translateY(-3px);
+    background: var(--burdeos-oscuro);
+}
+
+.texto-inferior {
+    margin-top: 8px;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--burdeos);
+    text-align: center;
+}
+
+/* ==========================
+   EXPERIENCIA PRINCIPAL
+========================== */
+
+#experiencia {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+.encabezado {
+    text-align: center;
+    padding: 30px 0 45px;
+}
+
+.adorno {
+    font-size: 35px;
+    color: var(--dorado);
+}
+
+.etiqueta {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #b99550;
+    margin-bottom: 13px;
+}
+
+.encabezado h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--burdeos);
+    font-size: clamp(29px, 5vw, 43px);
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.encabezado p:not(.etiqueta) {
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.linea-dorada {
+    display: block;
+    width: 85px;
+    height: 1px;
+    background: var(--dorado);
+    margin: 25px auto 0;
+}
+
+/* ==========================
+   GALERÍA DE RECUERDOS
+========================== */
+
+.galeria {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0 55px;
+}
+
+.galeria h2,
+.dedicatoria h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 32px);
+    color: var(--burdeos);
+    margin-bottom: 12px;
+}
+
+.descripcion {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.fotos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+.foto {
+    padding: 5px;
+    background: #fffaf3;
+    border: 1px solid var(--dorado);
+    box-shadow: 0 8px 25px rgba(60, 20, 30, 0.12);
+    overflow: hidden;
+}
+
+.foto img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1122 / 1402;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.foto:hover img {
+    transform: scale(1.025);
+}
+
+/* ==========================
+   DEDICATORIA
+========================== */
+
+.dedicatoria {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(145deg, #f8eee1, #fffaf3);
+    padding: 45px 25px;
+    margin: 15px 0 45px;
+    border: 1px solid var(--dorado);
+    box-shadow: 0 8px 25px rgba(60, 20, 30, 0.08);
+}
+
+.decoracion {
+    display: block;
+    width: min(100%, 520px);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 25px;
+}
+
+.dedicatoria h2 {
+    margin-bottom: 17px;
+}
+
+.dedicatoria > p:last-child {
+    max-width: 750px;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* ==========================
+   MENSAJE SORPRESA
+========================== */
+
+.sorpresa {
+    text-align: center;
+    padding: 15px 0 55px;
+}
+
+#btnSorpresa {
+    background: linear-gradient(135deg, #7c263c, #481222);
+    color: var(--champagne);
+    border: 1px solid var(--dorado);
+    border-radius: 30px;
+    padding: 15px 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    max-width: 100%;
+}
+
+#btnSorpresa:hover {
+    background: var(--burdeos-oscuro);
+    transform: translateY(-2px);
+}
+
+.mensaje-sorpresa {
+    background: #fffaf3;
+    border: 1px solid var(--dorado);
+    padding: 40px 25px;
+    margin: 25px auto 0;
+    max-width: 750px;
+    box-shadow: 0 8px 25px rgba(60, 20, 30, 0.1);
+    animation: aparecer 0.6s ease;
+}
+
+.mensaje-sorpresa h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--burdeos);
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.mensaje-sorpresa p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.estrella,
+.corazon {
+    color: #b99550;
+    font-size: 32px;
+}
+
+/* ==========================
+   PIE DE PÁGINA
+========================== */
+
+.pie {
+    text-align: center;
+    padding: 35px 0 25px;
+    border-top: 1px solid #e4d1ac;
+}
+
+.pie p {
+    font-size: 19px;
+}
+
+.pie h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--burdeos);
+    margin: 12px 0;
+}
+
+.pie .marca {
+    font-style: italic;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+#btnVolver {
+    background: transparent;
+    color: var(--burdeos);
+    border: 1px solid var(--dorado);
+    padding: 13px 26px;
+    border-radius: 25px;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnVolver:hover {
+    background: var(--burdeos);
+    color: var(--champagne);
+}
+
+/* ==========================
+   CONTROL MUSICAL
+========================== */
+
+.control-musica {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 9999;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--dorado);
+    border-radius: 50%;
+    background: rgba(84, 22, 41, 0.95);
+    color: #f5dfaa;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.control-musica:hover {
+    transform: scale(1.08);
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================
+   TABLETS Y CELULARES
+========================== */
+
+@media (max-width: 768px) {
+
+    #experiencia {
+        padding: 20px 14px;
+    }
+
+    .fotos {
+        gap: 14px;
+    }
+
+    .dedicatoria {
+        padding: 35px 18px;
+    }
+
+    .decoracion {
+        width: min(100%, 420px);
+    }
+}
+
+@media (max-width: 600px) {
+
+    #inicio {
+        padding: 8px;
+    }
+
+    .portada {
+        width: 100%;
+        height: 78svh;
+        min-height: 450px;
+    }
+
+    .texto-portada {
+        top: 34%;
+        left: 12%;
+        width: 76%;
+    }
+
+    .texto-portada h1 {
+        font-size: clamp(23px, 6vw, 30px);
+    }
+
+    .subtitulo {
+        font-size: 17px;
+    }
+
+    .frase-portada {
+        font-size: 14px;
+    }
+
+    #btnAbrir {
+        top: 68%;
+        left: 17%;
+        width: 66%;
+        font-size: 13px;
+    }
+
+    .texto-inferior {
+        font-size: 15px;
+    }
+
+    #experiencia {
+        padding: 15px 12px;
+    }
+
+    .encabezado {
+        padding: 25px 0 35px;
+    }
+
+    .fotos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .foto img {
+        width: 100%;
+        aspect-ratio: 1122 / 1402;
+        object-fit: cover;
+    }
+
+    .dedicatoria {
+        padding: 30px 15px;
+    }
+
+    .decoracion {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .dedicatoria > p:last-child {
+        font-size: 18px;
+    }
+
+    .mensaje-sorpresa {
+        padding: 30px 18px;
+    }
+
+    .mensaje-sorpresa p {
+        font-size: 18px;
+    }
+
+    .control-musica {
+        right: 14px;
+        bottom: 14px;
+    }
+}
