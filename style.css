@@ -399,4 +399,176 @@ body {
         font-size: 19px;
     }
 
+   
+/* =================================
+   MEJORAS VISUALES MD-003 PREMIUM
+================================= */
+
+/* PORTADA */
+#inicio {
+    min-height: 100svh;
+    padding: 25px 16px;
+}
+
+.portada {
+    width: 100%;
+    max-width: 460px;
+    margin: auto;
+}
+
+/* EXPERIENCIA */
+#experiencia {
+    max-width: 760px;
+    padding: 25px 20px;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    padding: 20px 0 30px;
+}
+
+.encabezado h1 {
+    font-size: clamp(27px, 6vw, 38px);
+    line-height: 1.2;
+}
+
+.encabezado p:not(.etiqueta) {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* GALERÍA */
+.galeria {
+    padding: 15px 0 35px;
+}
+
+.galeria h2,
+.dedicatoria h2 {
+    font-size: 27px;
+}
+
+.descripcion {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.fotos {
+    gap: 12px;
+}
+
+.foto {
+    padding: 6px;
+    border-radius: 3px;
+}
+
+.foto img {
+    border-radius: 2px;
+}
+
+/* DEDICATORIA */
+.dedicatoria {
+    padding: 35px 22px;
+    margin: 10px 0 30px;
+    border-radius: 3px;
+}
+
+/* La imagen anterior era un marco completo,
+   no un adorno floral pequeño. */
+.decoracion {
+    display: none;
+}
+
+.dedicatoria::before {
+    content: "✦";
+    display: block;
+    color: var(--dorado);
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.dedicatoria > p:last-child {
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* MENSAJE SORPRESA */
+.sorpresa {
+    padding: 10px 0 35px;
+}
+
+#btnSorpresa {
+    max-width: 100%;
+    padding: 15px 22px;
+}
+
+.mensaje-sorpresa {
+    border-radius: 3px;
+    padding: 35px 20px;
+}
+
+.mensaje-sorpresa h2 {
+    font-size: 26px;
+}
+
+.mensaje-sorpresa p {
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* PIE */
+.pie {
+    padding: 30px 0 20px;
+}
+
+.pie h3 {
+    font-size: 24px;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+
+    #inicio {
+        padding: 20px 12px;
+    }
+
+    .portada {
+        max-width: 100%;
+    }
+
+    #experiencia {
+        padding: 20px 16px;
+    }
+
+    .encabezado {
+        padding: 20px 0 25px;
+    }
+
+    .fotos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .dedicatoria {
+        padding: 30px 18px;
+    }
+
+    .dedicatoria > p:last-child {
+        font-size: 18px;
+    }
+
+    .mensaje-sorpresa {
+        padding: 30px 18px;
+    }
+
+    .mensaje-sorpresa p {
+        font-size: 18px;
+    }
+
+    .control-musica {
+        width: 45px;
+        height: 45px;
+        right: 14px;
+        bottom: 14px;
+    }
+}
 }
