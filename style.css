@@ -29,54 +29,65 @@ body {
     display: none !important;
 }
 
+
 /* ==========================
-   PORTADA PRINCIPAL
+   PORTADA A PANTALLA COMPLETA
 ========================== */
 
 #inicio {
+    position: relative;
+    width: 100%;
     min-height: 100vh;
     min-height: 100svh;
-    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 12px;
-    background: radial-gradient(circle, #fffaf3, #ead8c8);
-}
-
-.portada {
-    position: relative;
-    width: min(100%, 650px);
-    height: min(82svh, 820px);
-    min-height: 480px;
+    overflow: hidden;
+    padding: 0;
+    
+    /* La imagen ahora cubre toda la pantalla */
     background-image: url("img/portada.png");
-    background-position: center;
-    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center center;
     background-repeat: no-repeat;
-    filter: drop-shadow(0 10px 22px rgba(53, 16, 30, 0.22));
 }
 
+/* El contenedor ya no limita el tamaño de la imagen */
+.portada {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    min-height: 0;
+    background: transparent;
+    filter: none;
+}
+
+/* Textos sobre la imagen */
 .texto-portada {
     position: absolute;
-    top: 34%;
-    left: 13%;
-    width: 74%;
+    top: 35%;
+    left: 10%;
+    width: 80%;
     text-align: center;
-    color: var(--champagne);
+    color: #fff0d5;
 }
 
 .texto-portada .etiqueta {
-    color: #e9c77e;
+    color: #f5d58e;
+    font-size: 12px;
+    letter-spacing: 2px;
 }
 
 .texto-portada h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(25px, 5vw, 39px);
+    font-size: clamp(27px, 6vw, 42px);
     line-height: 1.2;
-    margin-bottom: 14px;
+    margin-bottom: 15px;
     color: #f8dfaa;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
 
 .subtitulo {
@@ -84,20 +95,23 @@ body {
     font-style: italic;
     margin-bottom: 14px;
     color: #fff0d5;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 .frase-portada {
     font-size: 17px;
     line-height: 1.5;
     color: #fff0d5;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
+/* Botón */
 #btnAbrir {
     position: absolute;
-    top: 68%;
+    top: 67%;
     left: 20%;
     width: 60%;
-    min-height: 48px;
+    min-height: 50px;
     background: linear-gradient(135deg, #7c263c, #481222);
     color: #fff0d5;
     border: 1px solid #e7c477;
@@ -105,21 +119,66 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 15px;
     cursor: pointer;
-    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.25);
-    transition: 0.3s ease;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.3);
+    z-index: 2;
 }
 
 #btnAbrir:hover {
     transform: translateY(-3px);
-    background: var(--burdeos-oscuro);
 }
 
+/* Texto inferior */
 .texto-inferior {
-    margin-top: 8px;
+    position: absolute;
+    bottom: 20px;
+    left: 5%;
+    width: 90%;
+    text-align: center;
     font-size: 16px;
     font-style: italic;
-    color: var(--burdeos);
-    text-align: center;
+    color: #fff0d5;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+    z-index: 2;
+}
+
+/* Ajustes para celular */
+@media (max-width: 600px) {
+
+    #inicio {
+        min-height: 100vh;
+        min-height: 100svh;
+        background-position: center center;
+    }
+
+    .texto-portada {
+        top: 34%;
+        left: 8%;
+        width: 84%;
+    }
+
+    .texto-portada h1 {
+        font-size: 29px;
+    }
+
+    .subtitulo {
+        font-size: 17px;
+    }
+
+    .frase-portada {
+        font-size: 15px;
+    }
+
+    #btnAbrir {
+        top: 67%;
+        left: 15%;
+        width: 70%;
+        font-size: 14px;
+    }
+
+    .texto-inferior {
+        bottom: 18px;
+        font-size: 14px;
+    }
 }
 
 /* ==========================
