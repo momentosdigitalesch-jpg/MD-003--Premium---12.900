@@ -129,30 +129,46 @@ body {
 /* FRASE INFERIOR DE LA PORTADA */
 
 
+
 .texto-inferior {
     position: absolute;
-    bottom: 65px;
+    bottom: 145px;
     left: 50%;
     transform: translateX(-50%);
-    width: min(78%, 460px);
-    padding: 12px 18px;
-    text-align: center;
 
+    width: 85%;
+    max-width: 480px;
+
+    text-align: center;
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(15px, 3.5vw, 19px);
+    font-size: clamp(17px, 3.5vw, 21px);
+    font-weight: 700;
     font-style: italic;
     line-height: 1.4;
 
-    color: #fff0d5;
-    background: rgba(53, 16, 30, 0.88);
-    border: 1px solid rgba(214, 180, 106, 0.75);
-    border-radius: 30px;
+    color: #fff8e9;
 
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    background: rgba(53, 10, 24, 0.94);
+    border: 1px solid #e5c477;
+    border-radius: 12px;
 
-    z-index: 10;
+    padding: 13px 18px;
+
+    text-shadow: 0 2px 5px #260712;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+
+    z-index: 20;
 }
+
+@media (max-width: 600px) {
+    .texto-inferior {
+        bottom: 125px;
+        width: 84%;
+        font-size: 17px;
+        padding: 12px 14px;
+    }
+}
+
 
 @media (max-width: 600px) {
     .texto-inferior {
