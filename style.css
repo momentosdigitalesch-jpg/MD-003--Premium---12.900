@@ -13,6 +13,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background: var(--crema);
     color: var(--texto);
@@ -24,23 +28,27 @@ body {
     display: none !important;
 }
 
-/* PORTADA */
+/* ==========================
+   PORTADA
+========================== */
 
 #inicio {
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 20px;
-    background: radial-gradient(circle, #fffaf3 0%, #f0dfd0 100%);
+    padding: 20px 14px;
+    background:
+        radial-gradient(circle, #fffaf3 0%, #f0dfd0 100%);
 }
 
 .portada {
     position: relative;
     width: 100%;
     max-width: 510px;
-    aspect-ratio: 1170 / 1280;
+    aspect-ratio: 1 / 1;
     background-image: url("img/portada.png");
     background-position: center;
     background-size: contain;
@@ -53,14 +61,14 @@ body {
     left: 14%;
     width: 72%;
     text-align: center;
-    color: #f5e8ce;
+    color: var(--champagne);
 }
 
 .etiqueta {
     font-family: 'Playfair Display', serif;
     font-size: 11px;
     letter-spacing: 3px;
-    color: #d6b46a;
+    color: #b99550;
     margin-bottom: 13px;
 }
 
@@ -76,13 +84,13 @@ body {
     font-size: 20px;
     font-style: italic;
     margin-bottom: 12px;
-    color: #f5e8ce;
+    color: var(--champagne);
 }
 
 .frase-portada {
     font-size: 16px;
     line-height: 1.4;
-    color: #f5e8ce;
+    color: var(--champagne);
 }
 
 #btnAbrir {
@@ -111,37 +119,42 @@ body {
     font-size: 17px;
     font-style: italic;
     color: var(--burdeos);
+    text-align: center;
 }
 
-/* EXPERIENCIA */
+/* ==========================
+   EXPERIENCIA PRINCIPAL
+========================== */
 
 #experiencia {
     width: 100%;
-    max-width: 850px;
+    max-width: 760px;
     margin: auto;
-    padding: 45px 22px;
+    padding: 30px 22px;
 }
 
 .encabezado {
     text-align: center;
-    padding: 25px 0 45px;
+    padding: 20px 0 35px;
 }
 
 .adorno {
-    font-size: 35px;
+    font-size: 32px;
     color: var(--dorado);
 }
 
 .encabezado h1 {
     font-family: 'Playfair Display', serif;
     color: var(--burdeos);
-    font-size: clamp(28px, 5vw, 42px);
+    font-size: clamp(27px, 6vw, 38px);
+    line-height: 1.2;
     margin: 12px 0;
 }
 
 .encabezado p:not(.etiqueta) {
-    font-size: 19px;
+    font-size: 18px;
     font-style: italic;
+    line-height: 1.5;
 }
 
 .linea-dorada {
@@ -149,40 +162,42 @@ body {
     width: 75px;
     height: 1px;
     background: var(--dorado);
-    margin: 25px auto 0;
+    margin: 22px auto 0;
 }
 
-/* GALERÍA */
+/* ==========================
+   GALERÍA
+========================== */
 
 .galeria {
     text-align: center;
-    padding: 30px 0 55px;
+    padding: 15px 0 40px;
 }
 
 .galeria h2,
 .dedicatoria h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 29px;
+    font-size: 27px;
     color: var(--burdeos);
     margin-bottom: 12px;
 }
 
 .descripcion {
-    font-size: 18px;
-    margin-bottom: 28px;
+    font-size: 17px;
+    margin-bottom: 22px;
 }
 
 .fotos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+    gap: 12px;
 }
 
 .foto {
-    background: white;
-    padding: 9px;
+    background: #fff;
+    padding: 7px;
     border: 1px solid #e3d0ad;
-    box-shadow: 0 6px 18px rgba(60, 20, 30, 0.12);
+    box-shadow: 0 5px 15px rgba(60, 20, 30, 0.10);
 }
 
 .foto img {
@@ -192,14 +207,16 @@ body {
     object-fit: cover;
 }
 
-/* DEDICATORIA */
+/* ==========================
+   DEDICATORIA
+========================== */
 
 .dedicatoria {
     position: relative;
     text-align: center;
     background: #f6eee4;
-    padding: 45px 25px;
-    margin: 15px 0 45px;
+    padding: 35px 22px;
+    margin: 10px 0 35px;
     border: 1px solid #e4d1ac;
 }
 
@@ -208,7 +225,7 @@ body {
     max-width: 40%;
     height: auto;
     object-fit: contain;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .dedicatoria h2 {
@@ -218,15 +235,17 @@ body {
 .dedicatoria > p:last-child {
     max-width: 550px;
     margin: auto;
-    font-size: 21px;
-    line-height: 1.6;
+    font-size: 19px;
+    line-height: 1.5;
 }
 
-/* SORPRESA */
+/* ==========================
+   MENSAJE SORPRESA
+========================== */
 
 .sorpresa {
     text-align: center;
-    padding: 15px 0 50px;
+    padding: 10px 0 40px;
 }
 
 #btnSorpresa {
@@ -234,11 +253,12 @@ body {
     color: var(--champagne);
     border: 1px solid var(--dorado);
     border-radius: 30px;
-    padding: 15px 25px;
+    padding: 15px 22px;
     font-family: 'Playfair Display', serif;
     font-size: 15px;
     cursor: pointer;
     transition: 0.3s;
+    max-width: 100%;
 }
 
 #btnSorpresa:hover {
@@ -247,9 +267,9 @@ body {
 }
 
 .mensaje-sorpresa {
-    background: white;
+    background: #fff;
     border: 1px solid var(--dorado);
-    padding: 35px 25px;
+    padding: 35px 22px;
     margin: 25px auto 0;
     max-width: 550px;
     box-shadow: 0 5px 20px rgba(60, 20, 30, 0.08);
@@ -259,13 +279,13 @@ body {
 .mensaje-sorpresa h2 {
     font-family: 'Playfair Display', serif;
     color: var(--burdeos);
-    font-size: 27px;
+    font-size: 26px;
     margin: 15px 0;
 }
 
 .mensaje-sorpresa p {
-    font-size: 21px;
-    line-height: 1.6;
+    font-size: 19px;
+    line-height: 1.5;
 }
 
 .estrella,
@@ -274,11 +294,13 @@ body {
     font-size: 30px;
 }
 
-/* PIE */
+/* ==========================
+   PIE
+========================== */
 
 .pie {
     text-align: center;
-    padding: 35px 0 15px;
+    padding: 30px 0 20px;
     border-top: 1px solid #e4d1ac;
 }
 
@@ -288,7 +310,7 @@ body {
 
 .pie h3 {
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
+    font-size: 24px;
     color: var(--burdeos);
     margin: 10px 0;
 }
@@ -307,17 +329,25 @@ body {
     border-radius: 25px;
     font-family: 'Playfair Display', serif;
     cursor: pointer;
+    transition: 0.3s;
 }
 
-/* BOTÓN MUSICAL */
+#btnVolver:hover {
+    background: var(--burdeos);
+    color: var(--champagne);
+}
+
+/* ==========================
+   BOTÓN MUSICAL
+========================== */
 
 .control-musica {
     position: fixed;
-    right: 18px;
-    bottom: 18px;
+    right: 16px;
+    bottom: 16px;
     z-index: 9999;
-    width: 43px;
-    height: 43px;
+    width: 45px;
+    height: 45px;
     border: 1px solid var(--dorado);
     border-radius: 50%;
     background: rgba(84, 22, 41, 0.95);
@@ -332,7 +362,9 @@ body {
     transform: scale(1.08);
 }
 
-/* ANIMACIONES */
+/* ==========================
+   ANIMACIONES
+========================== */
 
 @keyframes aparecer {
     from {
@@ -346,12 +378,18 @@ body {
     }
 }
 
-/* CELULARES */
+/* ==========================
+   RESPONSIVE
+========================== */
 
 @media (max-width: 600px) {
 
     #inicio {
-        padding: 12px;
+        padding: 15px 12px;
+    }
+
+    .portada {
+        max-width: 100%;
     }
 
     .texto-portada {
@@ -380,162 +418,6 @@ body {
     }
 
     #experiencia {
-        padding: 30px 16px;
-    }
-
-    .fotos {
-        gap: 10px;
-    }
-
-    .dedicatoria {
-        padding: 35px 18px;
-    }
-
-    .dedicatoria > p:last-child {
-        font-size: 19px;
-    }
-
-    .mensaje-sorpresa p {
-        font-size: 19px;
-    }
-
-   
-/* =================================
-   MEJORAS VISUALES MD-003 PREMIUM
-================================= */
-
-/* PORTADA */
-#inicio {
-    min-height: 100svh;
-    padding: 25px 16px;
-}
-
-.portada {
-    width: 100%;
-    max-width: 460px;
-    margin: auto;
-}
-
-/* EXPERIENCIA */
-#experiencia {
-    max-width: 760px;
-    padding: 25px 20px;
-}
-
-/* ENCABEZADO */
-.encabezado {
-    padding: 20px 0 30px;
-}
-
-.encabezado h1 {
-    font-size: clamp(27px, 6vw, 38px);
-    line-height: 1.2;
-}
-
-.encabezado p:not(.etiqueta) {
-    font-size: 18px;
-    line-height: 1.5;
-}
-
-/* GALERÍA */
-.galeria {
-    padding: 15px 0 35px;
-}
-
-.galeria h2,
-.dedicatoria h2 {
-    font-size: 27px;
-}
-
-.descripcion {
-    font-size: 17px;
-    margin-bottom: 22px;
-}
-
-.fotos {
-    gap: 12px;
-}
-
-.foto {
-    padding: 6px;
-    border-radius: 3px;
-}
-
-.foto img {
-    border-radius: 2px;
-}
-
-/* DEDICATORIA */
-.dedicatoria {
-    padding: 35px 22px;
-    margin: 10px 0 30px;
-    border-radius: 3px;
-}
-
-/* La imagen anterior era un marco completo,
-   no un adorno floral pequeño. */
-.decoracion {
-    display: none;
-}
-
-.dedicatoria::before {
-    content: "✦";
-    display: block;
-    color: var(--dorado);
-    font-size: 32px;
-    margin-bottom: 18px;
-}
-
-.dedicatoria > p:last-child {
-    font-size: 19px;
-    line-height: 1.5;
-}
-
-/* MENSAJE SORPRESA */
-.sorpresa {
-    padding: 10px 0 35px;
-}
-
-#btnSorpresa {
-    max-width: 100%;
-    padding: 15px 22px;
-}
-
-.mensaje-sorpresa {
-    border-radius: 3px;
-    padding: 35px 20px;
-}
-
-.mensaje-sorpresa h2 {
-    font-size: 26px;
-}
-
-.mensaje-sorpresa p {
-    font-size: 19px;
-    line-height: 1.5;
-}
-
-/* PIE */
-.pie {
-    padding: 30px 0 20px;
-}
-
-.pie h3 {
-    font-size: 24px;
-}
-
-/* CELULARES */
-@media (max-width: 600px) {
-
-    #inicio {
-        padding: 20px 12px;
-    }
-
-    .portada {
-        max-width: 100%;
-    }
-
-    #experiencia {
         padding: 20px 16px;
     }
 
@@ -544,7 +426,6 @@ body {
     }
 
     .fotos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 9px;
     }
 
@@ -565,10 +446,7 @@ body {
     }
 
     .control-musica {
-        width: 45px;
-        height: 45px;
         right: 14px;
         bottom: 14px;
     }
-}
 }
