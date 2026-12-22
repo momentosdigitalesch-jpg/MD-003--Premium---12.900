@@ -29,8 +29,9 @@ body {
     display: none !important;
 }
 
+
 /* ==========================
-   PORTADA A PANTALLA COMPLETA
+   PORTADA - DISEÑO AJUSTADO
 ========================== */
 
 #inicio {
@@ -62,11 +63,13 @@ body {
     filter: none;
 }
 
+/* BLOQUE COMPLETO DE TEXTOS */
+
 .texto-portada {
     position: absolute;
-    top: 35%;
-    left: 10%;
-    width: 80%;
+    top: 24%;
+    left: 8%;
+    width: 84%;
     text-align: center;
     color: #fff0d5;
 }
@@ -74,49 +77,56 @@ body {
 .texto-portada .etiqueta {
     color: #f5d58e;
     font-size: 12px;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
 }
 
 .texto-portada h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(27px, 6vw, 42px);
     line-height: 1.2;
-    margin-bottom: 15px;
+    margin-bottom: 16px;
     color: #f8dfaa;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
 }
 
 .subtitulo {
-    font-size: 20px;
+    font-size: 21px;
     font-style: italic;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
     color: #fff0d5;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
 .frase-portada {
-    font-size: 17px;
+    font-size: 18px;
     line-height: 1.5;
     color: #fff0d5;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
 }
 
-/* BOTÓN DE APERTURA */
+/* BOTÓN ABRIR SORPRESA */
 
 #btnAbrir {
     position: absolute;
-    top: 63%;
-    left: 20%;
-    width: 60%;
-    min-height: 50px;
+    top: 57%;
+    left: 15%;
+    width: 70%;
+    min-height: 52px;
+
     background: linear-gradient(135deg, #7c263c, #481222);
     color: #fff0d5;
+
     border: 1px solid #e7c477;
-    border-radius: 30px;
+    border-radius: 35px;
+
     font-family: 'Playfair Display', serif;
-    font-size: 15px;
+    font-size: 16px;
+
     cursor: pointer;
+
     box-shadow: 0 5px 16px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
     z-index: 5;
 }
 
@@ -125,50 +135,95 @@ body {
     background: var(--burdeos-oscuro);
 }
 
-/* FRASE INFERIOR DE LA PORTADA */
-
-
+/* FRASE INFERIOR: SOLO TEXTO */
 
 .texto-inferior {
     position: absolute;
-    bottom: 105px;
+    bottom: 85px;
     left: 5%;
-    width: 75%;
-    padding: 10px 12px;
-    text-align: center;
+    width: 78%;
 
+    padding: 0;
+    margin: 0;
+
+    text-align: center;
     font-family: 'Cormorant Garamond', serif;
-    font-size: 18px;
+    font-size: 17px;
     font-style: italic;
-    line-height: 1.35;
+    line-height: 1.4;
 
     color: #fff0d5;
-    background: rgba(53, 16, 30, 0.92);
-    border: 1px solid #d6b46a;
-    border-radius: 25px;
 
-    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-    z-index: 10;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+
+    z-index: 5;
 }
 
+/* ==========================
+   AJUSTES PARA CELULAR
+========================== */
+
 @media (max-width: 600px) {
-    .texto-inferior {
-        bottom: 125px;
-        width: 84%;
-        font-size: 17px;
-        padding: 12px 14px;
+
+    #inicio {
+        min-height: 100vh;
+        min-height: 100svh;
+        background-position: center center;
     }
-}
 
+    .texto-portada {
+        top: 23%;
+        left: 7%;
+        width: 86%;
+    }
 
-@media (max-width: 600px) {
-    .texto-inferior {
-        bottom: 75px;
-        width: 82%;
-        padding: 10px 12px;
+    .texto-portada .etiqueta {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+
+    .texto-portada h1 {
+        font-size: 30px;
+        margin-bottom: 13px;
+    }
+
+    .subtitulo {
+        font-size: 18px;
+        margin-bottom: 13px;
+    }
+
+    .frase-portada {
+        font-size: 16px;
+    }
+
+    #btnAbrir {
+        top: 56%;
+        left: 12%;
+        width: 76%;
+        min-height: 50px;
         font-size: 15px;
     }
+
+    .texto-inferior {
+        bottom: 85px;
+        left: 5%;
+        width: 78%;
+        font-size: 15px;
+    }
+
+    .control-musica {
+        right: 14px;
+        bottom: 14px;
+        z-index: 20;
+    }
 }
+
 
 
 /* ==========================
